@@ -419,3 +419,39 @@ msgstr "Examen"
 msgctxt "view:quiz:"
 msgid "Submit"
 msgstr "Envia"
+
+msgctxt "model:ir.model.button,string:create_quiz_button"
+msgid "Create Quiz"
+msgstr "Crea un examen"
+
+msgctxt "model:ir.model.button,string:quiz_draft_button"
+msgid "Draft"
+msgstr "Torna a l’esborrany"
+
+msgctxt "model:ir.model.button,string:quiz_evaluate_button"
+msgid "Evaluate"
+msgstr "Avalua"
+
+msgctxt "model:ir.model.button,string:quiz_submit_button"
+msgid "Submit"
+msgstr "Envia"
+
+msgctxt "model:quiz,string:"
+msgid "Quiz"
+msgstr "Examen"
+
+msgctxt "model:quiz.category,string:"
+msgid "Quiz Category"
+msgstr "Categoria de l'examen"
+
+msgctxt "model:quiz.option,string:"
+msgid "Quiz Option"
+msgstr "Opció de l'examen"
+
+msgctxt "model:quiz.question,string:"
+msgid "Quiz Question"
+msgstr "Pregunta de l'examen"
+
+msgctxt "model:quiz.question.option,string:"
+msgid "Quiz Question Option"
+msgstr "Opció de la pregunta de l'examen"
